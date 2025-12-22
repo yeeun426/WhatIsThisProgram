@@ -5,6 +5,7 @@ module.exports = {
     "eslint:recommended",
     "plugin:@typescript-eslint/recommended",
     "plugin:react-hooks/recommended",
+    "plugin:@tanstack/eslint-plugin-query/recommended",
   ],
   // dist 디렉토리와 .eslintrc.cjs 파일을 ESLint 검사에서 제외
   ignorePatterns: ["dist", ".eslintrc.cjs"],
